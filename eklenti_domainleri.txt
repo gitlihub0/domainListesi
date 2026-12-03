@@ -42,7 +42,7 @@
 |HintDizi:https://hintdizi.com:443
 |Asyafilmizlesene:https://asyafilmizlesene.org
 |Asyaanimeleri:https://asyaanimeleri.top
-|OnePaceTr:https://www.onepacetr.net
+|OnePaceTr:https://onepacetr.net
 |OpenAnime:https://openani.me
 |AnimeElysium:https://animely.app
 |TRAnimaci:https://tranimaci.com
