@@ -4,7 +4,7 @@
 |Dizilla:https://dizilla.la
 |DiziGom:https://www.alliance4creativity.com
 |FilmModu:https://www.filmmodu.one
-|DiziPalOrijinal:https://dizipal1602.com
+|DiziPalOrijinal:https://dizipal1603.com
 |HDFilmCehennemi:https://www.hdfilmcehennemi.nl
 |Anizm:https://anizm.net
 |Animecix:https://animecix.tv
@@ -69,7 +69,7 @@
 |VegaMovies:https://1vegamovies.shop
 |MoviesMod:https://moviesmod.kids
 |4kHdHub:https://4khdhub.one
-|HDHUB4u:https://new17.hdhub4u.cl
+|HDHUB4u:https://new18.hdhub4u.cl
 |FlixHQ:https://flixhq.to
 |SeiCode:https://seicode.net
 |SelcukFlix:https://selcukflix.co
