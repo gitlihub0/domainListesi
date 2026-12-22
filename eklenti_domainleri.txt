@@ -47,7 +47,7 @@
 |AnimeElysium:https://animely.app
 |TRAnimaci:https://tranimaci.com
 |CizgiMax:https://cizgimax.online
-|CizgiveDizi:https://cizgivedizi.net
+|CizgiveDizi:https://cizgivedizi.org
 |KultFilmler:https://kultfilmler.net
 |RareFilmm:https://rarefilmm.com
 |FilmKutu:https://filmkutu.org
