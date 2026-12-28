@@ -4,7 +4,7 @@
 |Dizilla:https://dizilla.so
 |DiziGom:https://www.alliance4creativity.com
 |FilmModu:https://www.filmmodu.one
-|DiziPalOrijinal:https://dizipal1613.com
+|DiziPalOrijinal:https://dizipal1614.com
 |HDFilmCehennemi:https://www.hdfilmcehennemi.nl
 |Anizm:https://anizm.net
 |Animecix:https://animecix.tv
@@ -82,8 +82,8 @@
 |NowTv:https://www.nowtv.com.tr
 |Tv8:https://www.tv8.com.tr
 |Teve2:https://www.tv2.com.tr
-|TLC:https://www.tlctv.com.tr
-|DMax:https://www.dmax.com.tr
+|TLC:https://www.wbd.com
+|DMax:https://www.wbd.com
 |TrtCocuk:https://www.trtcocuk.net.tr
 |Kick:https://kick.com
 |GinikoCanli:https://www.giniko.com
