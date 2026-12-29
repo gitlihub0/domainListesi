@@ -82,8 +82,8 @@
 |NowTv:https://www.nowtv.com.tr
 |Tv8:https://www.tv8.com.tr
 |Teve2:https://www.tv2.com.tr
-|TLC:https://www.wbd.com
-|DMax:https://www.wbd.com
+|TLC:https://www.skydance.com
+|DMax:https://www.skydance.com
 |TrtCocuk:https://www.trtcocuk.net.tr
 |Kick:https://kick.com
 |GinikoCanli:https://www.giniko.com
